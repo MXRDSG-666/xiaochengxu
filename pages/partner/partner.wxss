@@ -1,0 +1,101 @@
+.partner-card {
+  text-align: center;
+}
+
+.partner-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 30rpx;
+}
+
+.avatar {
+  width: 120rpx;
+  height: 120rpx;
+  border-radius: 50%;
+  background: #f0f0f0;
+  margin-right: 20rpx;
+}
+
+.partner-info {
+  text-align: left;
+}
+
+.nickname {
+  display: block;
+  font-size: 36rpx;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10rpx;
+}
+
+.status {
+  font-size: 26rpx;
+  color: #2E7D32;
+}
+
+.stats-row {
+  display: flex;
+  justify-content: space-around;
+  margin: 40rpx 0;
+  padding: 30rpx 0;
+  border-top: 2rpx solid #f0f0f0;
+  border-bottom: 2rpx solid #f0f0f0;
+}
+
+.stat-item {
+  text-align: center;
+}
+
+.stat-num {
+  display: block;
+  font-size: 48rpx;
+  font-weight: bold;
+  color: #2E7D32;
+  margin-bottom: 10rpx;
+}
+
+.stat-label {
+  font-size: 24rpx;
+  color: #999;
+}
+
+.empty-card {
+  text-align: center;
+  padding: 80rpx 40rpx;
+}
+
+.empty-text {
+  display: block;
+  font-size: 36rpx;
+  color: #333;
+  margin-bottom: 20rpx;
+}
+
+.empty-sub {
+  display: block;
+  font-size: 28rpx;
+  color: #999;
+  margin-bottom: 40rpx;
+}
+
+.medal-wall {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30rpx;
+}
+
+.medal-item {
+  width: 20%;
+  text-align: center;
+}
+
+.medal-icon {
+  font-size: 60rpx;
+  margin-bottom: 10rpx;
+}
+
+.medal-name {
+  font-size: 24rpx;
+  color: #666;
+}

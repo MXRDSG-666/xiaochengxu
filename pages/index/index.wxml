@@ -1,0 +1,33 @@
+<view class="container">
+  <!-- 倒计时 -->
+  <view class="countdown-box">
+    <text class="countdown-label">距离408初试还有</text>
+    <text class="countdown-num">{{countdownDays}}天</text>
+  </view>
+  
+  <!-- 核心功能入口 -->
+  <view class="title">核心功能</view>
+  <view class="grid-4">
+    <view class="grid-item" bindtap="goToCheckin">
+      <view class="icon">📚</view>
+      <text>每日打卡</text>
+    </view>
+    <view class="grid-item" bindtap="goToResources">
+      <view class="icon">📖</view>
+      <text>资源中心</text>
+    </view>
+    <view class="grid-item" bindtap="goToNews">
+      <view class="icon">📰</view>
+      <text>考研资讯</text>
+    </view>
+    <view class="grid-item" bindtap="goToPartner">
+      <view class="icon">👥</view>
+      <text>学习搭子</text>
+    </view>
+  </view>
+  
+  <!-- 备考提示 -->
+  <view class="card tip-card">
+    <text class="tip-text">💪 今日已有 128 人打卡，坚持就是胜利！</text>
+  </view>
+</view>

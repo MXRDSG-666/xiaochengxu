@@ -1,0 +1,34 @@
+<view class="container">
+  <view class="card">
+    <view class="plan-title">408基础阶段全日制备考计划</view>
+    <view class="plan-stage">当前阶段：基础阶段</view>
+  </view>
+  
+  <view class="title">今日任务</view>
+  
+  <!-- 任务列表 -->
+  <view class="task-list">
+    <view class="task-item {{item.done ? 'done' : ''}}" 
+          wx:for="{{tasks}}" 
+          wx:key="id"
+          bindtap="toggleTask"
+          data-id="{{item.id}}">
+      <view class="task-time">{{item.time}}</view>
+      <view class="task-info">
+        <text class="task-name">{{item.name}}</text>
+        <text class="task-note" wx:if="{{item.note}}">{{item.note}}</text>
+      </view>
+      <view class="task-check">
+        <view class="checkbox {{item.done ? 'checked' : ''}}">
+          <text wx:if="{{item.done}}">✓</text>
+        </view>
+      </view>
+    </view>
+  </view>
+  
+  <!-- 底部操作 -->
+  <view class="bottom-bar">
+    <button class="btn-primary" bindtap="switchPlan">切换计划</button>
+    <button class="btn-primary" bindtap="viewStats">统计数据</button>
+  </view>
+</view>

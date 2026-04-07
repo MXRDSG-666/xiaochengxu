@@ -1,0 +1,45 @@
+<view class="container">
+  <!-- 我的搭子 -->
+  <view class="card partner-card" wx:if="{{hasPartner}}">
+    <view class="partner-header">
+      <image class="avatar" src="{{partner.avatar}}"></image>
+      <view class="partner-info">
+        <text class="nickname">{{partner.nickname}}</text>
+        <text class="status">今日打卡率 {{partner.todayRate}}%</text>
+      </view>
+    </view>
+    
+    <view class="stats-row">
+      <view class="stat-item">
+        <text class="stat-num">{{partner.mutualDays}}</text>
+        <text class="stat-label">共同打卡天数</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-num">{{partner.myRate}}%</text>
+        <text class="stat-label">我的完成率</text>
+      </view>
+      <view class="stat-item">
+        <text class="stat-num">{{partner.partnerRate}}%</text>
+        <text class="stat-label">对方完成率</text>
+      </view>
+    </view>
+    
+    <button class="btn-primary" bindtap="viewPartnerDetail">查看详情</button>
+  </view>
+  
+  <!-- 无搭子状态 -->
+  <view class="card empty-card" wx:else>
+    <text class="empty-text">还没有学习搭子</text>
+    <text class="empty-sub">找个搭子互相监督，共同进步</text>
+    <button class="btn-primary" bindtap="invitePartner">邀请搭子</button>
+  </view>
+  
+  <!-- 勋章墙 -->
+  <view class="title">勋章墙</view>
+  <view class="card medal-wall">
+    <view class="medal-item" wx:for="{{medals}}" wx:key="name">
+      <view class="medal-icon">{{item.icon}}</view>
+      <text class="medal-name">{{item.name}}</text>
+    </view>
+  </view>
+</view>

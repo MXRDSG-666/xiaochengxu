@@ -1,0 +1,35 @@
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-box">
+    <input placeholder="搜索408资源..." bindinput="onSearch" />
+  </view>
+  
+  <!-- 分类导航 -->
+  <scroll-view class="category-nav" scroll-x>
+    <view class="nav-item {{currentCategory === 'all' ? 'active' : ''}}" 
+          bindtap="switchCategory" data-cat="all">全部</view>
+    <view class="nav-item {{currentCategory === '408' ? 'active' : ''}}" 
+          bindtap="switchCategory" data-cat="408">408专项</view>
+    <view class="nav-item {{currentCategory === 'zhengti' ? 'active' : ''}}" 
+          bindtap="switchCategory" data-cat="zhengti">真题</view>
+    <view class="nav-item {{currentCategory === 'ganhuo' ? 'active' : ''}}" 
+          bindtap="switchCategory" data-cat="ganhuo">备考干货</view>
+    <view class="nav-item {{currentCategory === 'chongci' ? 'active' : ''}}" 
+          bindtap="switchCategory" data-cat="chongci">冲刺资料</view>
+  </scroll-view>
+  
+  <!-- 资源列表 -->
+  <view class="resource-list">
+    <view class="resource-card" wx:for="{{resources}}" wx:key="id" bindtap="openResource">
+      <view class="resource-cover">{{item.cover}}</view>
+      <view class="resource-info">
+        <text class="resource-title">{{item.title}}</text>
+        <text class="resource-desc">{{item.desc}}</text>
+        <view class="resource-meta">
+          <text class="resource-type">{{item.type}}</text>
+          <text class="resource-time">{{item.time}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>
